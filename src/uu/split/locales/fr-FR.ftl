@@ -19,6 +19,7 @@ split-after-help = Sortir des morceaux de taille fixe d'ENTRÉE vers PREFIXEaa, 
 split-executing-with-file = exécution avec FILE={ $file }
 # Messages d'erreur
 split-error-suffix-not-parsable = longueur de suffixe invalide : { $value }
+split-error-extra-operand = opérande supplémentaire { $operand }
 split-error-suffix-contains-separator = suffixe invalide { $value }, contient un séparateur de répertoire
 split-error-suffix-too-small = la longueur du suffixe doit être au moins { $length }
 split-error-multi-character-separator = séparateur multi-caractères { $separator }

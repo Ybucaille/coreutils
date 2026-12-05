@@ -2812,3 +2812,15 @@ fn test_number_by_lines_appended_bytes_discarded() {
     assert_eq!(String::from_utf8(xaa).unwrap(), "one\n");
     assert_eq!(String::from_utf8(xab).unwrap(), "two\n");
 }
+
+#[test]
+fn test_extra_operand() {
+    let (at, mut ucmd) = at_and_ucmd!();
+    at.touch("in");
+    ucmd.args(&["in", "pre", "extra", "more"])
+        .fails_with_code(1)
+        .stderr_contains("split: extra operand 'extra'\n")
+        .stderr_contains("for more information.")
+        .no_stdout();
+    assert!(!at.file_exists("preaa"));
+}

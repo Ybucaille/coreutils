@@ -10,6 +10,7 @@ pub use uucore::{format_usage, translate};
 
 pub const ARG_INPUT: &str = "input";
 pub const ARG_PREFIX: &str = "prefix";
+pub const ARG_EXTRA: &str = "extra";
 
 pub mod options {
     pub const BYTES: &str = "bytes";
@@ -194,6 +195,13 @@ pub fn uu_app() -> Command {
         .arg(
             Arg::new(ARG_PREFIX)
                 .default_value("x")
+                .value_parser(clap::value_parser!(OsString)),
+        )
+        // Collects operands past PREFIX so that uumain can report them like GNU.
+        .arg(
+            Arg::new(ARG_EXTRA)
+                .num_args(0..)
+                .hide(true)
                 .value_parser(clap::value_parser!(OsString)),
         )
 }

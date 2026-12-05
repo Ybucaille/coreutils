@@ -20,6 +20,7 @@ split-creating-file = creating file { $file }
 split-executing-with-file = executing with FILE={ $file }
 # Error messages
 split-error-suffix-not-parsable = invalid suffix length: { $value }
+split-error-extra-operand = extra operand { $operand }
 split-error-suffix-contains-separator = invalid suffix { $value }, contains directory separator
 split-error-suffix-too-small = the suffix length needs to be at least { $length }
 split-error-multi-character-separator = multi-character separator { $separator }

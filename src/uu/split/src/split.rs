@@ -11,6 +11,7 @@ mod number;
 mod platform;
 mod strategy;
 
+use crate::cli::ARG_EXTRA;
 use crate::cli::ARG_INPUT;
 use crate::cli::ARG_PREFIX;
 use crate::cli::options;
@@ -36,6 +37,13 @@ pub fn uumain(args: impl uucore::Args) -> UResult<()> {
     let diag_args = uucore::diagnostics::capture(&raw_args);
     let (args, obs_lines) = handle_obsolete(raw_args.into_iter());
     let matches = uucore::clap_localization::handle_clap_result(uu_app(), args)?;
+
+    if let Some(extra) = matches.get_one::<OsString>(ARG_EXTRA) {
+        return Err(UUsageError::new(
+            1,
+            translate!("split-error-extra-operand", "operand" => extra.quote()),
+        ));
+    }
 
     let settings = Settings::from(&matches, obs_lines.as_deref()).map_err(|e| {
         let message = format!("{e}");
