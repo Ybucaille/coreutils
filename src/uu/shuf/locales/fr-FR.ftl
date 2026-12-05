@@ -15,7 +15,7 @@ shuf-help-repeat = les lignes de sortie peuvent être répétées
 shuf-help-zero-terminated = le délimiteur de ligne est NUL, pas nouvelle ligne
 
 # Messages d'erreur
-shuf-error-unexpected-argument = argument inattendu { $arg } trouvé
+shuf-error-extra-operand = opérande supplémentaire { $operand }
 shuf-error-failed-to-open-for-writing = échec de l'ouverture de { $file } en écriture
 shuf-error-failed-to-open-random-source = échec de l'ouverture de la source aléatoire { $file }
 shuf-error-read-error = erreur de lecture

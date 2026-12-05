@@ -812,7 +812,7 @@ fn test_shuf_two_input_files() {
     new_ucmd!()
         .args(&["file_a", "file_b"])
         .fails()
-        .stderr_contains("unexpected argument 'file_b' found");
+        .stderr_contains("extra operand 'file_b'");
 }
 
 #[test]
@@ -820,7 +820,7 @@ fn test_shuf_three_input_files() {
     new_ucmd!()
         .args(&["file_a", "file_b", "file_c"])
         .fails()
-        .stderr_contains("unexpected argument 'file_b' found");
+        .stderr_contains("extra operand 'file_b'");
 }
 
 #[test]

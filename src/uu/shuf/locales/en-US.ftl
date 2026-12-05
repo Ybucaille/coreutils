@@ -16,7 +16,7 @@ shuf-help-repeat = output lines can be repeated
 shuf-help-zero-terminated = line delimiter is NUL, not newline
 
 # Error messages
-shuf-error-unexpected-argument = unexpected argument { $arg } found
+shuf-error-extra-operand = extra operand { $operand }
 shuf-error-failed-to-open-for-writing = failed to open { $file } for writing
 shuf-error-failed-to-open-random-source = failed to open random source { $file }
 shuf-error-read-error = read error

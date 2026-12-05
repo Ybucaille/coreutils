@@ -89,7 +89,7 @@ pub fn uumain(args: impl uucore::Args) -> UResult<()> {
         if let Some(second_file) = operands.next() {
             return Err(UUsageError::new(
                 1,
-                translate!("shuf-error-unexpected-argument", "arg" => second_file.quote()),
+                translate!("shuf-error-extra-operand", "operand" => second_file.quote()),
             ));
         }
         Mode::Default(file.into())
