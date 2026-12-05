@@ -102,6 +102,7 @@ expr-error-expected-closing-brace-instead-of = syntax error: expecting ')' inste
 expr-error-unmatched-opening-parenthesis = Unmatched ( or \(
 expr-error-unmatched-closing-parenthesis = Unmatched ) or \)
 expr-error-unmatched-opening-brace = Unmatched {"\\{"}
+expr-error-unmatched-bracket = Unmatched [, [^, [:, [., or [=
 expr-error-invalid-bracket-content = Invalid content of {"\\{\\}"}
 expr-error-trailing-backslash = Trailing backslash
 expr-error-too-big-range-quantifier-index = Regular expression too big

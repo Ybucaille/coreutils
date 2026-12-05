@@ -1073,6 +1073,15 @@ mod expr_arithmetic {
     }
 
     #[test]
+    fn test_unmatched_bracket() {
+        new_ucmd!()
+            .args(&["a", ":", "[a"])
+            .fails_with_code(2)
+            .no_stdout()
+            .stderr_is("expr: Unmatched [, [^, [:, [., or [=\n");
+    }
+
+    #[test]
     fn test_bre4() {
         new_ucmd!()
             .args(&["_", ":", "a\\(b"])

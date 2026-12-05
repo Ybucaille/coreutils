@@ -401,6 +401,10 @@ fn transpile_bre_to_ere(pattern_str: &str) -> ExprResult<String> {
         prev = curr;
     }
 
+    if in_bracket {
+        return Err(ExprError::UnmatchedBracket);
+    }
+
     Ok(re_string)
 }
 

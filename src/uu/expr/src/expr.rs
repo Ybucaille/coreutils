@@ -71,6 +71,8 @@ pub enum ExprError {
     UnmatchedClosingParenthesis,
     #[error("{}", translate!("expr-error-unmatched-opening-brace"))]
     UnmatchedOpeningBrace,
+    #[error("{}", translate!("expr-error-unmatched-bracket"))]
+    UnmatchedBracket,
     #[error("{}", translate!("expr-error-invalid-bracket-content"))]
     InvalidBracketContent,
     #[error("{}", translate!("expr-error-trailing-backslash"))]

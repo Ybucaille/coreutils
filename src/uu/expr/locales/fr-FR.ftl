@@ -102,6 +102,7 @@ expr-error-expected-closing-brace-instead-of = erreur de syntaxe : ')' attendu a
 expr-error-unmatched-opening-parenthesis = Parenthèse ouvrante ( ou \( non appariée
 expr-error-unmatched-closing-parenthesis = Parenthèse fermante ) ou \) non appariée
 expr-error-unmatched-opening-brace = Accolade ouvrante {"\\{"} non appariée
+expr-error-unmatched-bracket = [, [^, [:, [. ou [= non appariée
 expr-error-invalid-bracket-content = Contenu invalide de {"\\{\\}"}
 expr-error-trailing-backslash = Barre oblique inverse en fin
 expr-error-too-big-range-quantifier-index = Expression régulière trop grande
