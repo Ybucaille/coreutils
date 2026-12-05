@@ -201,6 +201,13 @@ fn test_sign_middle() {
         .no_stdout()
         .stderr_contains("invalid");
 }
-//uu: "-2+4" is not a valid number: invalid digit found in string
-//gnu: invalid adjustment `-2+4'
-//Both message is fine
+
+#[test]
+#[cfg(unix)]
+fn test_invalid_adjustment_message() {
+    new_ucmd!()
+        .args(&["-n", "x", "true"])
+        .fails_with_code(125)
+        .no_stdout()
+        .stderr_is("nice: invalid adjustment 'x'\n");
+}
