@@ -204,3 +204,13 @@ fn test_sign_middle() {
 //uu: "-2+4" is not a valid number: invalid digit found in string
 //gnu: invalid adjustment `-2+4'
 //Both message is fine
+
+#[test]
+#[cfg(unix)]
+fn test_command_not_found_message() {
+    new_ucmd!()
+        .arg("no-such-command-for-nice")
+        .fails_with_code(127)
+        .no_stdout()
+        .stderr_is("nice: 'no-such-command-for-nice': No such file or directory\n");
+}
